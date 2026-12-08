@@ -34,6 +34,9 @@ Or click **Code → Download ZIP** on [GitHub](https://github.com/guffy1234/MadP
    - *(Optional)* Install [Node.js (LTS)](https://nodejs.org/) if you want to run the included demo-data scripts directly.
    - Try asking the agent: *"Remove all demo data using `demo-data-cleanup`"* when you are ready to replace the sample PHYS-101 files with your own courses (or *"Run `demo-data-deploy`"* anytime to restore the sample dataset).
 
+> [!TIP] Fewer Approval Prompts (Turbo Mode)
+> Once you are comfortable with how the agent works in this workspace (especially with Git version history or backups in place), you can switch Antigravity's execution policy to **Turbo** mode in **Settings** to significantly reduce the number of manual approval prompts during multi-step tasks.
+
 ---
 
 ## Workspace Architecture (`raw/` → `wiki/` → `output/`)
