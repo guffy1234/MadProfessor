@@ -14,6 +14,17 @@ git clone https://github.com/guffy1234/MadProfessor.git
 
 Or click **Code → Download ZIP** on [GitHub](https://github.com/guffy1234/MadProfessor) and extract it to a folder on your computer (for example, `C:\MadProfessor` or `~/MadProfessor`).
 
+> [!NOTE] Connect to Your Own Private Repository
+> If you cloned this repository and want to version-control your own lectures, exams, and student feedback, disconnect from the original repo and push to your own (**private** recommended) repository:
+>
+> ```bash
+> git remote remove origin
+> git remote add origin https://github.com/<your-username>/<your-private-repo>.git
+> git push -u origin main
+> ```
+>
+> *(If you downloaded the ZIP instead, run `git init -b main && git add -A && git commit -m "Initial commit"` first — or simply ask Antigravity to set up your repository.)*
+
 ### 2. Install & Connect Obsidian (Your Knowledge Base Viewer/Editor)
 
 1. **Download:** Go to [obsidian.md/download](https://obsidian.md/download) and download the installer for your OS (Windows, macOS, or Linux).
