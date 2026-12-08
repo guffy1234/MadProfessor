@@ -1,0 +1,19 @@
+# Obsidian local UI/workspace state
+.obsidian/
+
+# Dependencies & temp files
+node_modules/
+.tmp-*.html
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# LaTeX build artifacts (if compiling .tex locally)
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
