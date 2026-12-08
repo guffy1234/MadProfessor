@@ -1,3 +1,5 @@
+![MadProfessor — AI-assisted Obsidian workspace for university physics](assets/madprofessor-banner.jpg)
+
 # MadProfessor
 
 AI-assisted Obsidian workspace and agent harness for a university physics professor — organizing source materials, a curated physics knowledge base, lecture plans, lectures, exams, and student work feedback.
