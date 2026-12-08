@@ -2,6 +2,40 @@
 
 AI-assisted Obsidian workspace and agent harness for a university physics professor — organizing source materials, a curated physics knowledge base, lecture plans, lectures, exams, and student work feedback.
 
+## Getting Started
+
+### 1. Get This Repository
+
+Clone it with Git:
+
+```bash
+git clone https://github.com/guffy1234/MadProfessor.git
+```
+
+Or click **Code → Download ZIP** on [GitHub](https://github.com/guffy1234/MadProfessor) and extract it to a folder on your computer (for example, `C:\MadProfessor` or `~/MadProfessor`).
+
+### 2. Install & Connect Obsidian (Your Knowledge Base Viewer/Editor)
+
+1. **Download:** Go to [obsidian.md/download](https://obsidian.md/download) and download the installer for your OS (Windows, macOS, or Linux).
+2. **Install:** Run the downloaded installer and launch Obsidian.
+3. **Add as a Vault:**
+   - On the welcome screen (or via the **Vault Switcher** icon in the bottom-left corner), find **Open folder as vault** and click **Open**.
+   - Select your local `MadProfessor` folder.
+4. **Verify:** Open [`wiki/index.md`](wiki/index.md) — Obsidian renders LaTeX formulas (`$...$`, `$$...$$`) and `[[wikilinks]]` out of the box. Local UI settings (`.obsidian/`) are automatically ignored by Git.
+
+### 3. Install & Connect Google Antigravity (Your AI Agent)
+
+1. **Download:** Go to [antigravity.google](https://antigravity.google) and download the installer for your OS (Windows, macOS, or Linux).
+2. **Install:** Run the installer, launch Antigravity, and sign in with your Google account.
+3. **Add the Project:**
+   - **Antigravity App:** Open **Projects** in the left sidebar → add/open your local `MadProfessor` folder.
+   - **Antigravity IDE:** Click **File → Open Folder…** and select your local `MadProfessor` folder.
+4. **Start Working:** Antigravity automatically reads [`AGENTS.md`](AGENTS.md) and discovers project skills via [`.agents/skills.json`](.agents/skills.json).
+   - *(Optional)* Install [Node.js (LTS)](https://nodejs.org/) if you want to run the included demo-data scripts directly.
+   - Try asking the agent: *"Remove all demo data using `demo-data-cleanup`"* when you are ready to replace the sample PHYS-101 files with your own courses (or *"Run `demo-data-deploy`"* anytime to restore the sample dataset).
+
+---
+
 ## Workspace Architecture (`raw/` → `wiki/` → `output/`)
 
 This folder is designed to be opened directly as an **Obsidian Vault** (native Markdown + LaTeX math rendering + `[[wikilinks]]`) and operated alongside AI coding agents (`AGENTS.md` / `CLAUDE.md`).
@@ -45,12 +79,6 @@ When adding course-specific materials inside `raw/submissions/` or `output/*`, g
 - `output/lectures/2026-fall-mechanics/`
 - `output/exams/2026-fall-mechanics/`
 - `output/feedback/2026-fall-mechanics/lab-01/`
-
-## Obsidian Setup
-
-1. Open Obsidian → **Open folder as vault** → select this directory (`MadProfessor`).
-2. Math rendering (`$...$` and `$$...$$`) works out of the box in Obsidian.
-3. `.obsidian/` is gitignored so personal UI layout and plugins stay local.
 
 ## Adding AI Skills
 
